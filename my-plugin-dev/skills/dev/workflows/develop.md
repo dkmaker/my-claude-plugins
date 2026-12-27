@@ -61,7 +61,7 @@ Update `<plugin>/.claude-plugin/plugin.json` → `"version": "x.y.z"`
 
 **DO NOT add version to marketplace.json plugin entries.** Per official Claude Code docs, `plugin.json` takes priority and you only need to set it in one place. Duplicating it in marketplace.json causes version drift.
 
-**Exception:** Plugins with no local `plugin.json` (e.g., external GitHub sources like `mcp-rest-api`) must have their version in marketplace.json since that's the only place to declare it.
+**External plugins** (e.g., `mcp-rest-api`): the version comes from `plugin.json` in the external repository, so do not add one here either.
 
 **For forked plugins** (like superpowers):
 - Update version in `plugin.json` only

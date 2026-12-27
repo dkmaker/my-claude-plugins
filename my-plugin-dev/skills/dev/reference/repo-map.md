@@ -71,9 +71,9 @@
 - **Dependencies**: Python 3.8+, Pillow (venv)
 
 ### mcp-rest-api — External plugin (GitHub)
-- **Source**: `dkmaker/mcp-rest-api` (GitHub repo, not local)
+- **Source**: `claude-plugin/` in `dkmaker/mcp-rest-api` (GitHub repo, not local)
 - **Type**: MCP server for REST API testing
-- **Note**: Version tracked in marketplace.json (no local plugin.json)
+- **Note**: Version tracked in that repository's plugin.json by Release Please
 
 ### my-plugin-dev — Feature plugin
 - **Manifest**: `my-plugin-dev/.claude-plugin/plugin.json`
